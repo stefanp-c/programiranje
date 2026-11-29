@@ -133,3 +133,20 @@ namespace SablonA
         }
     }
 }
+/*Podešavanje ListView kontrole:
+- View = Details
+- FullRowSelect = True
+- GridLines = True
+- MultiSelect = False
+Podešavanje ComboBox kontrole:
+
+- DropDownStyle = DropDownList
+
+Kontrola ListView treba da ima kolone:
+- ID
+- Autor
+- Naslov
+- Datum izdavanja
+- Cena
+- Broj strana
+- Tip*/
